@@ -21,8 +21,9 @@ Transition from ``World Space`` to ``Camera Space`` is done with ``lookAt matrix
 
 ### World Space
 
-``World Space`` coordinates are those coordinates, that are sent in network packets in Client<->Server communication.<br>
-WoW's ``World Space`` coordinates are Z-up. And thus for composing ``lookAt matix``, the ``(0,0,1)`` vector should be used as ``Up-vector``
-Some of rendering implementations assume, that coordinates are in ``World Space`` are Y-up, and supply ``(0,1,0)`` as Up-vector for ``lookAt matrix``. To bring all corresponding vertex coordinates and normal coordinates to Y-up notation, these implementation read ``(x,y,z)`` from files as ``(x,-z,y)`` and do other conversion, which not always lead to correct results. In last chapter it will be shown how to read data in Y-up notation to get proper results.<br>
+``World Space`` coordinates are those coordinates, that are sent in network packets in ``Client<->Server`` communication.<br>
+WoW's ``World Space`` coordinates are ``Z-up``. And thus for composing ``lookAt matix``, the ``(0,0,1)`` vector should be used as ``Up-vector``<br>
 <br>
-Apart from that, the Z-up notation will be used for explaining.
+Some of rendering implementations assume, that coordinates are in ``World Space`` are ``Y-up``, and supply ``(0,1,0)`` as ``Up-vector`` for ``lookAt matrix``. To bring all corresponding vertex coordinates and normal coordinates to ``Y-up`` notation, these implementation read ``(x,y,z)`` from files as ``(x,-z,y)`` and do other conversions, which not always lead to correct results. In last chapter it will be shown how to read data in ``Y-up`` notation to get proper results.<br>
+<br>
+Apart from that, the ``Z-up`` notation will be used for explaining.
